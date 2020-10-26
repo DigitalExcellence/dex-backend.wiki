@@ -144,7 +144,7 @@
 <th>Particulatirity</th>
 <tr>
 <td>GetAllEmbeddedProjects</td>
-<td>EmbedRead</td>
+<td>The user needs scope: EmbedRead to reach the endpoint.</td>
 <td></td>
 </tr>
 <tr>
