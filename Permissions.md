@@ -41,21 +41,21 @@
     <td colspan="1">EmbedRead</td>
     <td> x </td>
     <td> x </td>
-    <td>  </td>
+    <td> x </td>
     <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedWrite</td>
     <td> x </td>
     <td> x </td>
-    <td>  </td>
+    <td> x </td>
     <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightRead</td>
     <td> x </td>
     <td> x </td>
-    <td>  </td>
+    <td> x </td>
     <td>  </td>
   </tr>
 <tr align="center">
@@ -68,23 +68,23 @@
 <tr align="center">
     <td colspan="1">ProjectWrite</td>
     <td> x </td>
-    <td>  </td>
-    <td>  </td>
+    <td> x </td>
+    <td> x </td>
     <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">UserWrite</td>
     <td> x </td>
-    <td>  </td>
-    <td>  </td>
-    <td>  </td>
+    <td> x </td>
+    <td> x </td>
+    <td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">UserRead</td>
     <td> x </td>
-    <td>  </td>
-    <td>  </td>
-    <td>  </td>
+    <td> x </td>
+    <td> x </td>
+    <td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">RoleRead</td>
@@ -134,4 +134,183 @@
     <td>  </td>
     <td>  </td>
   </tr>
+</table>
+
+## Permissions per endpoint
+
+<table>
+<th>Endpoint</th>
+<th>Required scope</th>
+<th>Particulatirity</th>
+<tr>
+<td>GetAllEmbeddedProjects</td>
+<td>EmbedRead</td>
+<td></td>
+</tr>
+<tr>
+<td>GetEmbeddedProject</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CreateEmbeddedProject</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
+<tr>
+<td>DeleteEmbeddedProject</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td>The endpoint checks if the user is the owner of the embedded project or has Scope: EmbedWrite.</td>
+</tr>
+
+<tr>
+<td>GetFilesAsync</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
+<tr>
+<td>UploadSingleFile</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
+<tr>
+<td>GetSingleFile</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>DeleteSingleFile</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td>The endpoint checks if the user is the owner of the file or has scope: FileWrite</td>
+</tr>
+
+<tr>
+<td>GetAllHighlights</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>GetHighlight</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>GetHighlightsByProjectId</td>
+<td>The user needs scope: HighlightRead to reach the endpoint.</td>
+<td></td>
+</tr>
+<tr>
+<td>CreateHighlight</td>
+<td>The user needs scope: HighlightWrite to reach the endpoint.</td>
+<td></td>
+</tr>
+<tr>
+<td>UpdateHighlight</td>
+<td>The user needs scope: HighlightWrite to reach the endpoint.</td>
+<td></td>
+</tr>
+<tr>
+<td>DeleteHighlight</td>
+<td>The user needs scope: HighlightWrite to reach the endpoint.</td>
+<td></td>
+</tr>
+
+<tr>
+<td>GetAllProjects</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>GetProject</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>CreateProjectAsync</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
+<tr>
+<td>UpdateProject</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td>The endpoint checks if the user is the owner of the project and/or the user has scope: ProjectWrite </td>
+</tr>
+<tr>
+<td>DeleteProject</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td>The endpoint checks if the user is the owner of the project and/or the user has scope: ProjectWrite </td>
+</tr>
+
+<tr>
+<td>GetAllRoles</td>
+<td>The user needs scope: RoleRead to reach the endpoint.</td>
+<td> </td>
+</tr>
+<tr>
+<td>GetAllPossibleScopes</td>
+<td>The user needs scope: RoleRead to reach the endpoint.</td>
+<td> </td>
+</tr>
+<tr>
+<td>GetRole</td>
+<td>The user needs scope: RoleRead to reach the endpoint.</td>
+<td> </td>
+</tr>
+<tr>
+<td>CreateRoleAsync</td>
+<td>The user needs scope: RoleWrite to reach the endpoint.</td>
+<td> </td>
+</tr>
+<tr>
+<td>UpdateRole</td>
+<td>The user needs scope: RoleWrite to reach the endpoint.</td>
+<td> </td>
+</tr>
+<tr>
+<td>DeleteRole</td>
+<td>The user needs scope: RoleWrite to reach the endpoint.</td>
+<td>If the user has role: Adminsitrator or RegisteredUser he/she is not authorized. </td>
+</tr>
+<tr>
+<td>DeleteRole</td>
+<td>The user needs scope: RoleWrite to reach the endpoint.</td>
+<td>Scopes within Role.RegisteredUser or Role.Administrator can not be deleted. </td>
+</tr>
+<tr>
+<td>SetRole</td>
+<td>The user needs scope: RoleWrite to reach the endpoint.</td>
+<td>Scopes within Role.RegisteredUser or Role.Administrator can not be deleted. </td>
+</tr>
+
+<tr>
+<td>SearchInternalProjects</td>
+<td></td>
+<td> </td>
+</tr>
+
+<tr>
+<td>GetCurrentUser</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td> </td>
+</tr>
+<tr>
+<td>GetUser</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td> </td>
+</tr>
+<tr>
+<td>CreateAccountAsync</td>
+<td>The user should have scope UserWrite to reach the endpoint</td>
+<td> </td>
+</tr>
+<tr>
+<td>UpdateAccount</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td>The user should be owner of the account and/or have scope: UserWrite</td>
+</tr>
+<tr>
+<td>DeleteAccount</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
 </table>
