@@ -61,7 +61,7 @@
 <tr align="center">
     <td colspan="1">HighlightWrite</td>
     <td> x </td>
-    <td> x </td>
+    <td>  </td>
     <td>  </td>
     <td>  </td>
   </tr>
