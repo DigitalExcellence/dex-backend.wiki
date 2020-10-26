@@ -42,7 +42,7 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
-    <td>  </td>
+    <td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedWrite</td>
@@ -56,7 +56,7 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
-    <td>  </td>
+    <td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightWrite</td>
@@ -103,9 +103,9 @@
 <tr align="center">
     <td colspan="1">HighlightRead</td>
     <td> x </td>
-    <td>  </td>
-    <td>  </td>
-    <td>  </td>
+    <td> x </td>
+    <td> x </td>
+    <td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightWrite</td>
@@ -117,9 +117,9 @@
 <tr align="center">
     <td colspan="1">EmbedRead</td>
     <td> x </td>
-    <td>  </td>
-    <td>  </td>
-    <td>  </td>
+    <td> x </td>
+    <td> x </td>
+    <td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedWrite</td>
