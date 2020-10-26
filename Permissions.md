@@ -311,6 +311,6 @@
 <tr>
 <td>DeleteAccount</td>
 <td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
-<td></td>
+<td>The user should be owner of the account and/or have scope: UserWrite</td>
 </tr>
 </table>
