@@ -21,6 +21,10 @@
      <td>Guest</td>
      <td>Someone who is not logged in</td>
   </tr>
+  <tr>
+     <td>Data Officer</td>
+     <td>Someone who is able to retrieve and delete personal data from someone else on the same institution</td>
+  </tr>
 </table>
 
 ## Scopes
@@ -28,7 +32,7 @@
 <table>
   <tr>
     <th>Permission</th>
-    <th colspan="4">Roles</th>
+    <th colspan="5">Roles</th>
   </tr>
   <tr>
     <th/>
@@ -36,6 +40,7 @@
     <th>PrUser (public relations)</th>
     <th>RegisteredUser</th>
     <th>Guest</th>
+    <th>Data Officer</th>
   </tr>
   <tr align="center">
     <td colspan="1">EmbedRead</td>
@@ -43,6 +48,7 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
+    <td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedWrite</td>
@@ -50,6 +56,7 @@
     <td> x </td>
     <td> x </td>
     <td>  </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightRead</td>
@@ -57,6 +64,7 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightWrite</td>
@@ -64,6 +72,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">ProjectWrite</td>
@@ -71,6 +80,7 @@
     <td> x </td>
     <td> x </td>
     <td>  </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">UserWrite</td>
@@ -78,6 +88,7 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">UserRead</td>
@@ -85,6 +96,8 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
+<td> x </td>
+
   </tr>
 <tr align="center">
     <td colspan="1">RoleRead</td>
@@ -92,6 +105,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">RoleWrite</td>
@@ -99,6 +113,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightRead</td>
@@ -106,6 +121,7 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightWrite</td>
@@ -113,6 +129,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedRead</td>
@@ -120,6 +137,7 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedWrite</td>
@@ -127,12 +145,62 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
 <tr align="center">
     <td colspan="1">FileWrite</td>
     <td> x </td>
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
+  </tr>
+<tr align="center">
+    <td colspan="1">InstitutionUserRead</td>
+    <td>  </td>
+    <td>  </td>
+    <td>  </td>
+    <td> x </td>
+<td>  </td>
+  </tr>
+<tr align="center">
+    <td colspan="1">InstitutionUserWrite</td>
+    <td>  </td>
+    <td>  </td>
+    <td>  </td>
+    <td> x </td>
+<td>  </td>
+  </tr>
+<tr align="center">
+    <td colspan="1">InstitutionProjectWrite</td>
+    <td>  </td>
+    <td>  </td>
+    <td>  </td>
+    <td> x </td>
+<td>  </td>
+  </tr>
+<tr align="center">
+    <td colspan="1">InstitutionEmbedWrite</td>
+    <td>  </td>
+    <td>  </td>
+    <td>  </td>
+    <td> x </td>
+<td>  </td>
+  </tr>
+<tr align="center">
+    <td colspan="1">InstitutionRead</td>
+    <td> x </td>
+    <td>  </td>
+    <td>  </td>
+    <td>  </td>
+<td>  </td>
+  </tr>
+<tr align="center">
+    <td colspan="1">InstitutionWrite</td>
+    <td> x </td>
+    <td>  </td>
+    <td>  </td>
+    <td>  </td>
+<td>  </td>
   </tr>
 </table>
 
@@ -160,7 +228,7 @@
 <tr>
 <td>DeleteEmbeddedProject</td>
 <td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
-<td>The endpoint checks if the user is the owner of the embedded project or has Scope: EmbedWrite.</td>
+<td>The endpoint checks if the user is the owner of the embedded project or has Scope: EmbedWrite and/or should have scope: InstitutionEmbedWrite and have the same institution.</td>
 </tr>
 
 <tr>
@@ -238,7 +306,7 @@
 <tr>
 <td>DeleteProject</td>
 <td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
-<td>The endpoint checks if the user is the owner of the project and/or the user has scope: ProjectWrite </td>
+<td>The endpoint checks if the user is the owner of the project and/or the user has scope: ProjectWrite and/or should have scope: InstitutionProjectWrite and have the same institution</td>
 </tr>
 
 <tr>
@@ -296,7 +364,7 @@
 <tr>
 <td>GetUser</td>
 <td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
-<td> </td>
+<td>Or should have scope: InstitutionUserRead and have the same institution</td>
 </tr>
 <tr>
 <td>CreateAccountAsync</td>
@@ -311,6 +379,30 @@
 <tr>
 <td>DeleteAccount</td>
 <td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
-<td>The user should be owner of the account and/or have scope: UserWrite</td>
+<td>The user should be owner of the account and/or have scope: UserWrite and/or should have scope: InstitutionUserWrite and have the same institution</td>
+</tr>
+<td>GetAllInstitutions</td>
+<td>The user should have scope InstitutionRead to reach the endpoint (Role: Administrator)</td>
+<td></td>
+</tr>
+<tr>
+<td>GetInstitution</td>
+<td>The user should have scope InstitutionRead to reach the endpoint (Role: Administrator)</td>
+<td></td>
+</tr>
+<tr>
+<td>CreateInstitution</td>
+<td>The user should have scope InstitutionWrite to reach the endpoint (Role: Administrator)</td>
+<td></td>
+</tr>
+<tr>
+<td>UpdateInstitution</td>
+<td>The user should have scope InstitutionWrite to reach the endpoint (Role: Administrator)</td>
+<td></td>
+</tr>
+<tr>
+<td>DeleteInstitution</td>
+<td>The user should have scope InstitutionWrite to reach the endpoint (Role: Administrator)</td>
+<td></td>
 </tr>
 </table>
