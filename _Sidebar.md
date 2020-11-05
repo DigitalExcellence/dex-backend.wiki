@@ -13,6 +13,7 @@
 * [Persistence of Components](https://github.com/DigitalExcellence/dex-backend/wiki/Persistence-per-component)
 * [Service information](https://github.com/DigitalExcellence/dex-backend/wiki/Service-information)
 * [Role Permissions](https://github.com/DigitalExcellence/dex-backend/wiki/Permissions)
+* [Infrastructure](https://github.com/DigitalExcellence/dex-backend/wiki/Infrastructure)
 
 ### Tools
 * [SonarQube Local](https://github.com/DigitalExcellence/dex-backend/wiki/SonarQube)
