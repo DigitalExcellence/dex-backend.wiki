@@ -16,13 +16,14 @@ Click on the cogwheel in the topright corner of the Postman interface --> Settin
 In the general tab disable SSL certificate verification.
 
 3. Import environment and collection
+
 --> Click on import on the top left corner in the Postman interface.
 
-					--> Click on the folder tab
+--> Click on the folder tab
 
-					--> Select the Postman folder in the repository root directory.
+--> Select the Postman folder in the repository root directory.
 
-					--> Confirm import
+--> Confirm import
 
 Collection should show up in the left panel: 
 
