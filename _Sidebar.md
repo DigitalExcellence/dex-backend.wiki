@@ -4,6 +4,7 @@
 * [Home](https://github.com/DigitalExcellence/dex-backend/wiki)
 * [What is Digital Excellence](https://github.com/DigitalExcellence/dex-backend/wiki/General-Description)
 * [Getting Started](https://github.com/DigitalExcellence/dex-backend/wiki/Getting-Started)
+* [Postman guide](https://github.com/DigitalExcellence/dex-backend/wiki/Postman-guide)
 
 ### Technical Documentation
 * [Deployment Instructions](https://github.com/DigitalExcellence/dex-backend/wiki/Deploying-DeX)
