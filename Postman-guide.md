@@ -10,6 +10,7 @@ https://www.postman.com/downloads/
 2. Disable SSL certificate verification for local testing
 Click on the cogwheel in the topright corner of the Postman interface --> Settings.
 ![](https://i.gyazo.com/bcfc6b3e2ef7483bb26db9b4b0b7f1cc.png)
+
 In the general tab disable SSL certificate verification.
 
 3. Import environment and collection
