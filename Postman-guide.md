@@ -5,6 +5,7 @@ Postman is a very powerful tool used by DeX to do integration tests. We made thi
 
 ### Postman interface tool
 1. Download and install Postman from the link below
+
 https://www.postman.com/downloads/
 
 2. Disable SSL certificate verification for local testing
@@ -16,9 +17,13 @@ In the general tab disable SSL certificate verification.
 
 3. Import environment and collection
 --> Click on import on the top left corner in the Postman interface.
+
 					--> Click on the folder tab
+
 					--> Select the Postman folder in the repository root directory.
+
 					--> Confirm import
+
 Collection should show up in the left panel: 
 
 ![](https://i.gyazo.com/a85ed607727efedf7994551bcd4fcc4e.png)
