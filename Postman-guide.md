@@ -70,7 +70,7 @@ A new environment variable can be added by:
 
 ## Steps to add a tests
 
-create a new user.
+To practice a bit with Postman testing we writed this guide. This guide will help you to make a Postman integration tests for creating a new user.
 
 1. On the left side click collection DEV -> ACL -> Administrator -> User -> Right mouse button.
 2. Click Add request.
@@ -136,7 +136,8 @@ For more information: https://learning.postman.com/docs/writing-scripts/intro-to
 
 ## Exporting
 
-Collection can be exported by:
+### Collection can be exported by:
+
 1.Clicking the 3 dots --> Exporting
 
 ![exporting collection](https://i.gyazo.com/939eb97f596d3678bec0e8b167a007b4.png)
@@ -144,7 +145,8 @@ Collection can be exported by:
 2. Choose "Collection v.2.1 (recommended)".
 3. Overwrite file with old one.
 
-Environment variables can be exported by:
+### Environment variables can be exported by:
+
 1. Click on the "Manage Environment" button. (Most right button in the picture below)
 
 ![](https://i.gyazo.com/d9705837693730b99f8cffa49da5687b.png)
