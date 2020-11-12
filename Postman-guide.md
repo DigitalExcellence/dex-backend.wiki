@@ -9,6 +9,7 @@ https://www.postman.com/downloads/
 
 2. Disable SSL certificate verification for local testing
 Click on the cogwheel in the topright corner of the Postman interface --> Settings.
+
 ![](https://i.gyazo.com/bcfc6b3e2ef7483bb26db9b4b0b7f1cc.png)
 
 In the general tab disable SSL certificate verification.
@@ -19,8 +20,11 @@ In the general tab disable SSL certificate verification.
 					--> Select the Postman folder in the repository root directory.
 					--> Confirm import
 Collection should show up in the left panel: 
+
 ![](https://i.gyazo.com/a85ed607727efedf7994551bcd4fcc4e.png)
+
 Environment should show up in the top right corner drop down menu.
+
 ![](https://i.gyazo.com/e23d88533266c0f939eb30445f7551d4.png)
 
 ### Postman newman CLI
@@ -38,6 +42,7 @@ Each request can contain multiple tests. Examples of common tests are:
 2. Test response time
 
 Beneath some explanation about requests.
+
 ![](https://i.gyazo.com/aee82ba933f3beb2cf03229f967e3ef1.png)
 
 1. A environment variable in the body or URL is called this way.
