@@ -48,3 +48,5 @@ To check if API is working:
 1. Import both environment & collection .json files from backend repository in Postman.
 2. Make sure 'SSL certificate verification' setting in Postman is disabled.
 3. Collection: 'Digital-Excellence-API' should be under collections in the left panel. Environment 'Local' should be available in the top right corner of Postman.
+
+More instruction about Postman can be found here: [Postman guide](https://github.com/DigitalExcellence/dex-backend/wiki/Postman-guide)
