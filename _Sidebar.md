@@ -16,7 +16,7 @@
 * [Role Permissions](https://github.com/DigitalExcellence/dex-backend/wiki/Permissions)
 
 ### Infrastructure
-* [Migration](https://github.com/DigitalExcellence/dex-backend/wiki/Infrastructure)
+* [Migration](https://github.com/DigitalExcellence/dex-backend/wiki/Migration)
 
 ### Tools
 * [SonarQube Local](https://github.com/DigitalExcellence/dex-backend/wiki/SonarQube)
