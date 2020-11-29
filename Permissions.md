@@ -202,6 +202,15 @@
     <td>  </td>
 <td>  </td>
   </tr>
+  </tr>
+<tr align="center">
+    <td colspan="1">CallToActionOptionWrite</td>
+    <td> x </td>
+    <td>  </td>
+    <td>  </td>
+    <td>  </td>
+<td>  </td>
+  </tr>
 </table>
 
 ## Permissions per endpoint
@@ -403,6 +412,37 @@
 <tr>
 <td>DeleteInstitution</td>
 <td>The user should have scope InstitutionWrite to reach the endpoint (Role: Administrator)</td>
+<td></td>
+</tr>
+
+<tr>
+<td>GetAllCallToActionOptions</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
+<tr>
+<td>GetAllCallToActionOptionsFromType</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
+<tr>
+<td>GetOptionById</td>
+<td>The user should be at least registered to reach the endpoint (Role: RegisteredUser)</td>
+<td></td>
+</tr>
+<tr>
+<td>CreateCallToActionOption</td>
+<td>The user should have scope CallToActionOptionWrite to reach the endpoint</td>
+<td></td>
+</tr>
+<tr>
+<td>UpdateCallToActionOption</td>
+<td>The user should have scope CallToActionOptionWrite to reach the endpoint</td>
+<td></td>
+</tr>
+<tr>
+<td>DeleteCallToActionOption</td>
+<td>The user should have scope CallToActionOptionWrite to reach the endpoint</td>
 <td></td>
 </tr>
 </table>
