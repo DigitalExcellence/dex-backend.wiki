@@ -159,32 +159,32 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
-    <td> x </td>
-<td>  </td>
+    <td>  </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionUserWrite</td>
     <td>  </td>
     <td>  </td>
     <td>  </td>
-    <td> x </td>
-<td>  </td>
+    <td>  </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionProjectWrite</td>
     <td>  </td>
     <td>  </td>
     <td>  </td>
-    <td> x </td>
-<td>  </td>
+    <td>  </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionEmbedWrite</td>
     <td>  </td>
     <td>  </td>
     <td>  </td>
-    <td> x </td>
-<td>  </td>
+    <td>  </td>
+<td> x </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionRead</td>
