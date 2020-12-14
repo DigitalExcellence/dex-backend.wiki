@@ -25,17 +25,27 @@ To get a better idea of this tool see the image below.
 
 ![image](https://user-images.githubusercontent.com/44868678/102078741-b9574a00-3e0b-11eb-81fa-1fd28b3eb6ea.png)
 
-## 1Password
-
-Todo
-
 ## SonarQube
 
-Todo
+SonarQube is a linter we use for Angular. SonarQube is integrated in the pipeline for pull requests. 
+SonarQube checks the code for: 
+1. New Bugs
+1. New Vulnerabilities
+1. New Security Hotspots
+1. New Code Smells
+
+These are rated with letters from A to E where A is the best and E the worst.
+
+An example of a failed SonarQube run is shown below. It failed because there is too much duplicate code.
+
+![image](https://user-images.githubusercontent.com/44868678/102079216-8ceffd80-3e0c-11eb-9a68-7ff6aa5cf708.png)
 
 ## Cloudflare
 
 Todo
 
+## 1Password
+
+Todo
 
 
