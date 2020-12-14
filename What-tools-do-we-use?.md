@@ -1,14 +1,10 @@
 # Tools
 
-Contents: 
-[Postman](#Postman)
-
-[Sentry](#Sentry)
-
-[SonarQube](#SonarQube)
-
-[Cloudflare](#Cloudflare)
-
+Contents:  
+[Postman](#Postman)  
+[Sentry](#Sentry)  
+[SonarQube](#SonarQube)  
+[Cloudflare](#Cloudflare)    
 [1Password](#1Password)
 
 ## Postman
