@@ -19,5 +19,21 @@ Our applications are monitored by a tool called Sentry. https://sentry.io/
 
 Sentry logs and shows all exceptions throwed by our production API. Sentry also has a 'breadcrumps' feature 
 
-This helps us to get insight on which bugs are occurring often. This way we can easily prioritize which ones should 
+This helps us to get insight on which bugs are occurring often. This way we can easily prioritize which ones should be focussed on.
+
+![image](https://user-images.githubusercontent.com/44868678/102078741-b9574a00-3e0b-11eb-81fa-1fd28b3eb6ea.png)
+
+## 1Password
+
+Todo
+
+## SonarQube
+
+Todo
+
+## Cloudflare
+
+Todo
+
+
 
