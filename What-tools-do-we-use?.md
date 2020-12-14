@@ -1,6 +1,6 @@
 # Tools
 
-## Contents:  
+## Content 
 [Postman](#Postman)  
 [Sentry](#Sentry)  
 [SonarQube](#SonarQube)  
