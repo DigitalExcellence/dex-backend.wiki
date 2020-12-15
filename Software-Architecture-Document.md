@@ -1,0 +1,20 @@
+# Software Architecture Document
+During the time of creating the DeX platform, several important meetings were held where the architecture of the platform is formed (and continuously extended). For showing a clear view on our underlying software architecture, we created a software architecture document which shows the architecture based on the meetings we held during the process of creating the platform.
+
+In this wiki page we will cover the basics and show the diagrams that show our underlying architecture. For a more detailed view on our architecture, that also explains the diagram in more depth, you can visit our [created software architecture document](https://docs.google.com/document/d/1VH_h2MH5A7Smu_3S8B8KjOkWKSW0C7JZr4-Emsgvv0E/edit?usp=sharing).
+
+## C4 Model
+### C1 Context
+The diagram below contains the context of Digital Excellence.
+![DeX C4 Models-Level 1 (2)](https://user-images.githubusercontent.com/55654104/102254718-4e8c3880-3f09-11eb-8fc2-edf7140cebe2.png)
+
+### C2 Containers
+The diagram below gives a more in-depth look at Digital Excellence. The application uses multiple containers that together make up the entire application.
+![DeX C4 Models-Level 2 (3)](https://user-images.githubusercontent.com/55654104/102255340-41237e00-3f0a-11eb-8777-516f967d8d7b.png)
+
+### C3 Components
+The diagram below contains a more in-depth look at the API back end of Digital Excellence (one of the containers from the last diagram).
+![DeX C4 Models-Level 3 (2)](https://user-images.githubusercontent.com/55654104/102255363-4d0f4000-3f0a-11eb-8b7c-125926d032f4.png)
+
+## Do you want to learn more of the underlying architecture?
+With the above diagram you learned a lot of the applied architecture, but you've only scratched the surface. For more information about the diagrams, the persistence per component and the specification of interfaces, you can read our [complete software architecture document](https://docs.google.com/document/d/1VH_h2MH5A7Smu_3S8B8KjOkWKSW0C7JZr4-Emsgvv0E/edit?usp=sharing).
