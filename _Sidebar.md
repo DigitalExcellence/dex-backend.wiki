@@ -13,6 +13,7 @@
 * [Role Permissions](https://github.com/DigitalExcellence/dex-backend/wiki/Permissions)
 
 ### Infrastructure
+* [Explanation](https://github.com/DigitalExcellence/dex-backend/wiki/Explanation)
 * [Migration](https://github.com/DigitalExcellence/dex-backend/wiki/Migration)
 
 ### Tools
