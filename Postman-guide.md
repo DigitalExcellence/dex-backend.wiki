@@ -171,6 +171,31 @@ An array of response times is collected by adding the following line in the requ
 
 An response time threshhold is set in the environment variables. At the end in the "Global" folder one 'request' is executed which checks if the average time is not higher than the threshhold.
 
+## Test tab structure
+
+To keep things clear, we would like you to follow the test tab structure as beneath:
+
+1. Creation of variables
+2. Set environment variables
+3. Performance line as shown in the chapter above
+4. Tests
+
+## Folder structure
+
+Postman tests are executed in following order. Some requests also require another requests which is responsible for the cleanup.
+To make it easy to find cleanup request that belong to a creation request we would like you to do the following:
+
+1. Warmup ( Requests that create data relevant to all roles. For example account creations. Deleted in latest Cleanup folder. )  
+2. ACL  
+2.1 Role  
+2.1.1 Preperation ( Request that create data relevant to this role, deleted in Cleanup folder(s) at the end of this folder. )  
+2.1.2 Functionality tests   
+2.1.8 Functionality tests  
+2.1.9 Cleanup Role ( Cleanup that can be done with the same role, deletes data created in preperation folder )  
+2.1.10 Cleanup Administrator ( Cleanup that can only be done by the adminstrator, deletes data created in preperation folder )  
+3. Global ( For now used for performance test )  
+4. Cleanup ( Data that is created in warmup 
+
 ## Notes & Best practices
 
  - Postman interface does **not** import / export automatically, after for example switching branch import again to have the latest version.
