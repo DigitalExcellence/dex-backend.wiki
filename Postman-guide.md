@@ -182,7 +182,7 @@ To keep things clear, we would like you to follow the test tab structure as bene
 
 ## Folder structure
 
-Postman tests are executed in following order. Some requests also require another requests which is responsible for the cleanup.
+Postman tests are executed in following order. Some requests also require another request which is responsible for the cleanup.
 To make it easy to find cleanup request that belong to a creation request we would like you to do the following:
 
 1. Warmup ( Requests that create data relevant to all roles. For example account creations. Deleted in latest Cleanup folder. )  
