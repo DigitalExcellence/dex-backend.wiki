@@ -49,10 +49,12 @@ An example of a failed SonarQube run is shown below. It failed because there is 
 
 ## Cloudflare
 
-Todo
+Cloudflare is operating between our visitors and our server.  
+Cloudflare protects our servers against malicious traffic like DDOS protection. Our SSL certificate is also managed on the Cloudflare system which promises the user an end-to-end encryption.
+The performance of visits are improved because Cloudflare takes care of caching and compression.
 
 ## 1Password
 
-Todo
+1Password is a system used by DeX as a password vault to maintain passwords used for the different systems we use. 
 
 
