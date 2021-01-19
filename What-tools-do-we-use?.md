@@ -18,8 +18,9 @@ Examples of tests we use in DeX are:
 
 Postman is integrated within our Github pipeline. On each commit to a pull request all tests are runned. If the tests fail, it will not be able to merge the pull request to develop.  
  
-A [Postman guideline](https://github.com/DigitalExcellence/dex-backend/wiki/Postman-guide) was written by the DeX team, which can provide you with more information.
 ![Postmantests](https://user-images.githubusercontent.com/44868678/101143375-16d2e600-3617-11eb-935f-0e6406c6597f.PNG)
+
+A [Postman guideline](https://github.com/DigitalExcellence/dex-backend/wiki/Postman-guide) was written by the DeX team, which can provide you with more information.
 
 ## Sentry
 
