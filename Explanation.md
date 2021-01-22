@@ -19,4 +19,6 @@ The API is the link between the frontend and the database, so when you fill in a
 
 The identity server is used to identify people when logging into DeX, they will perform a check with the database or in other cases with another authorization method in our case the school API.
 The frontend is hosted on an Nginx server. On this Nginx server, Angular is being hosted. 
- 
+
+For more information on the Infrastructure, you check the following link: 
+https://docs.google.com/document/d/14MRzEvYGu_FGnyyBmFMcgi06-isC5yQk4xlFbE0QEQg/edit?usp=sharing 
