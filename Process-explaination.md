@@ -27,7 +27,7 @@ Todo
 
 Currently we work following the principles below.
 
-1. Sprints of 4 weeks. If holidays are within the 4 weeks the period might be different.
+1. Sprints of 3 weeks. If holidays are within the 3 weeks the period might be different.
 1. Project boards are on GitHub. https://github.com/orgs/DigitalExcellence/projects. Each activity is linked to an issue. Team members are responsible for the status of their own issues. Also do not forget to link the issue to the right project board.  
 ![GitHub Logo](https://i.gyazo.com/0cfa4c4b9c43972d8aca12e82a0b6326.png)
 
