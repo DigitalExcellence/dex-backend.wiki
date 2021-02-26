@@ -40,6 +40,21 @@ To check if API is working:
 3. Use user: 'bob' password: 'bob' to authorize.
 4. Click one of the API requests and check for response.
 
+## Rider setup
+### Prerequisites
+- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [Rider](https://www.jetbrains.com/rider/)
+
+### Steps
+1. Clone backend repository.
+2. Open solution.
+3. Ga naar Run -> Edit Configurations.
+4. Press the + sign and add two .NET Projects, one for the API and one for the Identity server.
+5. Press the + sign and add a Compound.
+6. Press the made Compound and the the API and the Identity server.
+
+[Here](https://www.youtube.com/watch?v=VtHjZSsLWfQ&feature=emb_title&ab_channel=CodeOpinion) is a video that shows these steps.
+
 ## Postman setup
 ### Prerequisites
 - [Postman](https://www.postman.com/downloads/)
