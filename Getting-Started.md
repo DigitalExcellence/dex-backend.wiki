@@ -40,7 +40,7 @@ To check if API is working:
 3. Use user: 'bob' password: 'bob' to authorize.
 4. Click one of the API requests and check for response.
 
-## Rider setup
+## Setup with Rider
 ### Prerequisites
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Rider](https://www.jetbrains.com/rider/)
