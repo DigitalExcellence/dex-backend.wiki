@@ -4,6 +4,8 @@
 
 Todo
 
+(You can also download EF Core and Dotnet like on Linux to run migrations)
+
 ## Linux
 
 While working on Dex in a Linux enviroment, you'll be probably be using Rider-like IDEs and there will be no "Package Manager Console" to do the migration operations.
