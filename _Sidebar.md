@@ -12,6 +12,9 @@
 * [Service information](https://github.com/DigitalExcellence/dex-backend/wiki/Service-information)
 * [Role Permissions](https://github.com/DigitalExcellence/dex-backend/wiki/Permissions)
 
+### Extending
+* [Add new data source to wizard](https://github.com/DigitalExcellence/dex-backend/wiki/Add-data-source-to-the-wizard)
+
 ### Infrastructure
 * [Explanation](https://github.com/DigitalExcellence/dex-backend/wiki/Explanation)
 * [Migration](https://github.com/DigitalExcellence/dex-backend/wiki/Migration)
