@@ -11,5 +11,11 @@ To visualize the performance Dex makes use of [Grafana](https://grafana.com/) th
 The tests (and visualization tools) are run through Docker using multiple Docker-Compose files. Each Docker-Compose file executes a different kind of test: load, stress, volume, etc. so for example to execute load tests a user would execute a command like `docker-compose -f docker-compose-load-tests.yml (or --file docker-compose-load-tests.yml) up`. This will run all applications through docker and the performance of the staging enviroment (by default) will be tested.
 
 ## How to execute performance tests
+As mentioned earlier the tests and infrastructure for testing is all run through Docker. Therefore you will need to have Docker installed for your OS including the Docker-Compose functionality. Further more you will also need the source code from git on your system.
+To execute each type of test the user needs to navigate to the root directory of DEX and then navigate to the `PerformanceTests` directory on Windows this can be done with `cd "YOUR_ROOT_DIRECTORY"/PerformanceTests`.
+
+Then the user can enter the following command the execute the available tests
+`docker-compose -f docker-compose-[testtype].tests.yml up`
+The test type is one of the following: `load`, 'stress'.
 
 ## How to write performance tests
