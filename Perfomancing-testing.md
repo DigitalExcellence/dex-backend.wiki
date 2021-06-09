@@ -8,7 +8,7 @@ For now Dex uses [K6](https://k6.io/), K6 is a cli that is based on the programm
 To visualize the performance Dex makes use of [Grafana](https://grafana.com/) this application is used for creating dashboards with live data. The Data is written from a timestamp based database called [Influx-db](https://www.influxdata.com/). K6 writes data during tests to InfluxDb while Grafana automatically refreshes it's data every 5 seconds by default (this can be increased or decreased).
 ![K6+Grafana+InfluxDb](https://miro.medium.com/max/875/1*fTPa8w2jMmQNDdWW5PJ9HQ.png)
 
-The tests (and visualization tools) are run through Docker using multiple Docker-Compose files. Each Docker-Compose file executes a different kind of test: load, stress, volumen, etc. so for example to execute load tests a user would execute a command like `docker-compose -f docker-compose-load-tests.yml (or --file docker-compose-load-tests.yml) up`. This will run all applications through docker and the performance of the staging enviroment (by default) will be tested.
+The tests (and visualization tools) are run through Docker using multiple Docker-Compose files. Each Docker-Compose file executes a different kind of test: load, stress, volume, etc. so for example to execute load tests a user would execute a command like `docker-compose -f docker-compose-load-tests.yml (or --file docker-compose-load-tests.yml) up`. This will run all applications through docker and the performance of the staging enviroment (by default) will be tested.
 
 ## How to execute performance tests
 
