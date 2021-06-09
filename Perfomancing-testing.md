@@ -18,4 +18,10 @@ Then the user can enter the following command the execute the available tests
 `docker-compose -f docker-compose-[testtype].tests.yml up`
 The test type is one of the following: `load`, 'stress'.
 
+Docker will now start 3 containers for the K6-cli, Grafana and Influx-DB users can then navigate to https://localhost:3000 to view the performance in Grafana.
+
+Congratulations you are now succesfully running performance tests! 🥳
+
+**Note: you can change the http(s) address to test in the `.env` file**
+
 ## How to write performance tests
