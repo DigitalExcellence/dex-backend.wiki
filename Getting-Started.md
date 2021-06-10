@@ -31,7 +31,7 @@ Elastic Synchronizer is an application which is responsible sending calls to the
 ### Prerequisites
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Visual Studio](https://visualstudio.microsoft.com/)
-- [RabbitMQ](https://www.rabbitmq.com/install-windows.html)  
+- [RabbitMQ](https://www.rabbitmq.com/install-windows.html) RabbitMQ can be installed as a service from the link on the left, but you can also use the RabbitMQ container in our Docker Compose file.
 
 ### Steps
 1. Clone backend repository
@@ -54,7 +54,7 @@ To check if API is working:
 ### Prerequisites
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Rider](https://www.jetbrains.com/rider/)
-- [RabbitMQ](https://www.rabbitmq.com/install-windows.html)  
+- [RabbitMQ](https://www.rabbitmq.com/install-windows.html) RabbitMQ can be installed as a service from the link on the left, but you can also use the RabbitMQ container in our Docker Compose file.
 
 ### Steps
 1. Clone backend repository.
