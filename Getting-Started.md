@@ -1,11 +1,16 @@
 # About
 This wiki article explains the steps and tools that are necessary in order to get the backend services running.  
 
-The backend consist of the following three services:
+The backend consist of the services:
 - API (https://localhost:5001)
 - Identity Server (https://localhost:5005)
 - Database
-
+- Notification system  
+The notification system is responsible for sending emails ( in the future this may be expanded with sending notifications to the frontend )
+- Job Scheduler  
+The Job Scheduler is responsible for starting jobs every now and then. For now it is only used to check for graduating users. 
+- Elastic Synchronizer  
+Elastic Synchronizer is an application which is responsible sending calls to the ElasticSearch instance to keep our MSSQL database up to date with the Elastic dataset.
 
 ## Setup with docker
 ### Prerequisites
@@ -26,11 +31,14 @@ The backend consist of the following three services:
 ### Prerequisites
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Visual Studio](https://visualstudio.microsoft.com/)
+- [RabbitMQ](https://www.rabbitmq.com/install-windows.html)  
 
 ### Steps
 1. Clone backend repository
 2. Open solution 
 3. Right click -> Set as startup projects: Choose "Multiple startup projects" and select action 'Start' for 1_API and 6_IdentityServer 
+
+If the error below shows up your instance of RabbitMQ may not be running or the connection credentials ( [appsettings.Development.json](https://github.com/DigitalExcellence/dex-backend/blob/develop/API/appsettingsapi.Development.json) ) may be incorrect.
 
 ### Tips
 After launch: check if database is created by using SQL Server Object Explorer.
