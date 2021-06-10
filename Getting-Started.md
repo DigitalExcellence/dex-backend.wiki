@@ -38,7 +38,9 @@ Elastic Synchronizer is an application which is responsible sending calls to the
 2. Open solution 
 3. Right click -> Set as startup projects: Choose "Multiple startup projects" and select action 'Start' for 1_API and 6_IdentityServer 
 
-If the error below shows up your instance of RabbitMQ may not be running or the connection credentials ( [appsettings.Development.json](https://github.com/DigitalExcellence/dex-backend/blob/develop/API/appsettingsapi.Development.json) ) may be incorrect.
+If the error below shows up your instance of RabbitMQ may not be running or the connection credentials ( [appsettings.Development.json](https://github.com/DigitalExcellence/dex-backend/blob/develop/API/appsettingsapi.Development.json) ) may be incorrect.  
+![image](https://user-images.githubusercontent.com/44868678/121504731-85d43180-c9e2-11eb-9d68-e57bcc5c98b7.png)
+
 
 ### Tips
 After launch: check if database is created by using SQL Server Object Explorer.
@@ -52,6 +54,7 @@ To check if API is working:
 ### Prerequisites
 - [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 - [Rider](https://www.jetbrains.com/rider/)
+- [RabbitMQ](https://www.rabbitmq.com/install-windows.html)  
 
 ### Steps
 1. Clone backend repository.
