@@ -1,3 +1,6 @@
+All available endpoints available in the 'develop' branch can be found in our [Swagger documentation](https://api.staging.dex.software/index.html)
+
+
 ## Endpoints of API Back end
 
 | Controller             | Endpoint        | Method | Required Role/Scope | Description                          |
