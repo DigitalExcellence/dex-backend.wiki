@@ -15,7 +15,7 @@ As mentioned earlier the tests and infrastructure for testing is all run through
 To execute each type of test the user needs to navigate to the root directory of DEX and then navigate to the `PerformanceTests` directory on Windows this can be done with `cd "YOUR_ROOT_DIRECTORY"/PerformanceTests`.
 
 Then the user can enter the following command the execute the available tests
-`docker-compose -f docker-compose-[testtype].tests.yml up`
+`docker-compose -f docker-compose-[testtype]-tests.yml up`
 The `[testtype]` is one of the following: `load`, `stress` or `soak`.
 
 Docker will now start 3 containers for the K6-cli, Grafana and Influx-DB users can then navigate to https://localhost:3000 to view the performance in Grafana.
