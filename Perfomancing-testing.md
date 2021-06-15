@@ -22,7 +22,8 @@ Docker will now start 3 containers for the K6-cli, Grafana and Influx-DB users c
 
 Congratulations you are now succesfully running performance tests! 🥳
 
-**Note: you can change the http(s) address to test in the `.env` file**
+**Note: you can change the http(s) address to test in the `.env` file. You need to create it yourself. Add the line below**   
+```export BASE_ADDRESS=https://api.staging.dex.software```  
 
 ## How to write performance tests
 
