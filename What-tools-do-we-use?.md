@@ -6,6 +6,7 @@
 [SonarQube](#SonarQube)  
 [Cloudflare](#Cloudflare)    
 [1Password](#1Password)
+[K6](#K6)
 
 ## Postman
 We use a tool called Postman. https://www.postman.com/  
@@ -58,5 +59,9 @@ The performance of visits are improved because Cloudflare takes care of caching 
 ## 1Password
 
 1Password is a system used by DeX as a password vault to maintain passwords used for the different systems we use. 
+
+## K6
+
+K6 is a CLI written in GO used to execute performance tests for DEX read more about performance testing and K6 [here](https://github.com/DigitalExcellence/dex-backend/wiki/Perfomancing-testing).
 
 
