@@ -26,11 +26,11 @@ Congratulations you are now succesfully running performance tests! 🥳
 
 ## How to write performance tests
 
-Writing performance is fairly easy, but it is very important to know what you are actually testing before writing your tests. Like for example, if you would like to test if the GetProjects endpoint can handle a load of 1000 VU's for 1 hour, than you have a well defined scenario that you can write tests for. These scenario's should be defined together with the stakeholders as they should decide how performant they want to have their application, but keep in mind that you as developer are a technical expert and you should advise the stakeholders accordingly. 
+Writing performancetests is fairly easy, but it is very important to know what you are actually testing before writing your tests. Like for example, if you would like to test if the GetProjects endpoint can handle a load of 1000 VU's for 1 hour, than you have a well defined scenario that you can write tests for. These scenario's should be defined together with the stakeholders as they should decide how performant they want to have their application, but keep in mind that you as developer are a technical expert and you should advise the stakeholders accordingly. 
 
 After you have defined the test scenario, you should determine what type of test your scenario is. This can be for example a loadtest, a stresstest a soaktest, etc. To learn more about different types of performance test please visit the research in the [DEX drive](https://docs.google.com/document/d/1zfNJ88HpEvLdgeSNNsJiQRV1w5-vwHYIBbZMNggbR7U) or other sources like [Qualitest](https://www.qualitestgroup.com/demystifying-six-major-types-performance-testing/).
 
-When you have a cleary defined testscenario and you know what type of test you are writing, then you are ready to actually write performance tests. In the example below we are writing a stress test for the GetProjects endpoint. Stress testing is used to test the robustness of an application and to push the application beyond it's normal workload. (All tests are written in JavaScript)
+When you have a clearly defined testscenario and you know what type of test you are writing, then you are ready to actually write performance tests. In the example below we are writing a stress test for the GetProjects endpoint. Stress testing is used to test the robustness of an application and to push the application beyond it's normal workload. (All tests are written in JavaScript)
 
 We start by writing the code the Virtual Users (VU's) will execute during the test. Take a look at the example below:
 ```
@@ -57,5 +57,55 @@ export default function() {
     if (!result) {
         errorRate.add(1)
     }
+}
+```
+
+After you have written your VU test you will need to define you scenario in the right file. Since we are writing stresstests our scenarios should be defined in the following directory `(dex-root)/PerformanceTests/StressTests/stress-tests.js`. Take a look at the example below on how you should define your scenario for K6.
+```
+// Import the test code the default function is what every VU will execute.
+import getProjectsTest from './Tests/getprojects-load-tests';
+
+// This is the main function for running load tests using K6.
+// For more information please read the K6 documentation found here: https://k6.io/docs/
+// or the research about performancing testing found in the DEX Drive.
+
+// Scenario runtime in seconds
+const defaultScenarioRuntime = 300;
+// Amount of virtual users for each test
+const virtualUsersPerScenario = 5000;
+
+export let options = {
+    scenarios: {
+        getProjectsScenario: {
+            // The executor the scenario will use see THIS IS VERY IMPORTANT FOR EVERY TEST TYPE : https://k6.io/docs/using-k6/scenarios/executors/
+            executor: 'constant-vus',
+            // Amount of virtual users
+            preAllocatedVUs: virtualUsersPerScenario,
+            maxVUs: virtualUsersPerScenario,
+            // amount of requests per second
+            rate: 5000, // 5000 RPS, since timeUnit is the default 1s
+            // No gracefull stop the time the tests right.
+            gracefulStop: '0s',
+            // Tracking tags.
+            tags: { test_type: 'getProjectsScenario' },
+            // Test duration
+            duration: defaultScenarioRuntime + 's',
+            // The amount of time before the test will start since the cli is executed.
+            startTime: defaultScenarioRuntime * 1 + 's',
+            // The function the scenario will execute.
+            exec: "testGetProjectEndpoints"
+        },
+    },
+    thresholds: {
+        // Request duration for getting datasources should be smaller than 250ms for 95% of the requests and under 350ms for 99% of the requests.
+        'http_req_duration{test_type:getProjectsScenario}': ['p(95)<250', 'p(99)<350'],
+        // Requests for the getDataSource scenario that are allowed to fail must no be more than 1%.
+        'checks{scenario:getProjectsScenario}': ['rate<0.01'],
+    }
+}
+
+// This function will be called using the exec property of the scenario.
+export function testGetProjectEndpoints() {
+    getProjectsTest();
 }
 ```
