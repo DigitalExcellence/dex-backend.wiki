@@ -109,3 +109,31 @@ export function testGetProjectEndpoints() {
     getProjectsTest();
 }
 ```
+
+After having defined your scenario you are done and ready to execute your tests by looking at the step above this article if you ran your tests succesfull K6 will write it's Data to K6 and the console it ran in. Keep in mind that stress test data is logged after the tests has finished. This has to do with the Constant VU's executor.
+
+The data logged to the console should look like this:
+```
+k6_stress_tests | running (20.1s), 0000/5000 VUs, 495 complete and 2098 interrupted iterations
+k6_stress_tests | getProjectsScenario ✓ [ 100% ] 5000 VUs  10s
+k6_stress_tests |
+k6_stress_tests |      data_received.........................: 2.5 MB  124 kB/s
+k6_stress_tests |      data_sent.............................: 1.7 MB  84 kB/s
+k6_stress_tests |      http_req_blocked......................: avg=1.13s    min=300ns   med=500ns    max=5.72s  p(90)=4.53s    p(95)=4.64s
+k6_stress_tests |      http_req_connecting...................: avg=431.74ms min=0s      med=0s       max=1.68s  p(90)=1.66s    p(95)=1.67s
+k6_stress_tests |      http_req_duration.....................: avg=626.96ms min=28.97ms med=139.86ms max=5.79s  p(90)=2.2s     p(95)=4.05s
+k6_stress_tests |      ✗ { test_type:getProjectsScenario }...: avg=626.96ms min=28.97ms med=139.86ms max=5.79s  p(90)=2.2s     p(95)=4.05s
+k6_stress_tests |      http_req_failed.......................: 100.00% ✓ 495    ✗ 0
+k6_stress_tests |      http_req_receiving....................: avg=112.49ms min=0s      med=7.16ms   max=3.3s   p(90)=62.99ms  p(95)=830.62ms
+k6_stress_tests |      http_req_sending......................: avg=122.47µs min=24.9µs  med=76.6µs   max=2.19ms p(90)=207.62µs p(95)=257.39µs
+k6_stress_tests |      http_req_tls_handshaking..............: avg=675.94ms min=0s      med=0s       max=4.14s  p(90)=2.78s    p(95)=2.89s
+k6_stress_tests |      http_req_waiting......................: avg=514.34ms min=28.8ms  med=122.52ms max=5.79s  p(90)=2.12s    p(95)=3.99s
+k6_stress_tests |      http_reqs.............................: 495     24.617949/s
+k6_stress_tests |      iteration_duration....................: avg=1.75s    min=29.11ms med=221.6ms  max=9.94s  p(90)=4.83s    p(95)=5.05s
+k6_stress_tests |      iterations............................: 495     24.617949/s
+k6_stress_tests |      vus...................................: 5000    min=0    max=5000
+k6_stress_tests |      vus_max...............................: 5000    min=5000 max=5000
+k6_stress_tests |
+k6_stress_tests | time="2021-06-15T08:32:32Z" level=error msg="some thresholds have failed"
+k6_stress_tests exited with code 99
+```
