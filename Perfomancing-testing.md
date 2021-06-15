@@ -16,7 +16,7 @@ To execute each type of test the user needs to navigate to the root directory of
 
 Then the user can enter the following command the execute the available tests
 `docker-compose -f docker-compose-[testtype].tests.yml up`
-The test type is one of the following: `load`, 'stress'.
+The `[testtype]` is one of the following: `load`, `stress` or `soak`.
 
 Docker will now start 3 containers for the K6-cli, Grafana and Influx-DB users can then navigate to https://localhost:3000 to view the performance in Grafana.
 
