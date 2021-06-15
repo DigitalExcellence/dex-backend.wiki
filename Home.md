@@ -11,6 +11,7 @@ To learn what DeX is and what our goals are, visit [this](https://github.com/Dig
 2. [Coding guidelines](https://github.com/DigitalExcellence/dex-backend/wiki/Coding-guidelines)
 3. [Managing Entity Framework Migrations](https://github.com/DigitalExcellence/dex-backend/wiki/Manage-migrations)
 4. [Integration testing: Postman guide](https://github.com/DigitalExcellence/dex-backend/wiki/Postman-guide)
+5. [Performance testing with K6](https://github.com/DigitalExcellence/dex-backend/wiki/Perfomancing-testing)
 
 ## Documentation
 
@@ -18,7 +19,6 @@ To learn what DeX is and what our goals are, visit [this](https://github.com/Dig
 2. [Deployment](https://github.com/DigitalExcellence/dex-backend/wiki/Deploying-DeX)
 3. [Permissions](https://github.com/DigitalExcellence/dex-backend/wiki/Permissions)
 4. [Release process](https://github.com/DigitalExcellence/dex-backend/wiki/Release-process)
-5. [Performance testing](https://github.com/DigitalExcellence/dex-backend/wiki/Perfomancing-testing)
 
 ## Misc
 
