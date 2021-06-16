@@ -12,7 +12,7 @@
 * [Service information](https://github.com/DigitalExcellence/dex-backend/wiki/Service-information)
 * [Role Permissions](https://github.com/DigitalExcellence/dex-backend/wiki/Permissions)
 * [Performance Testing](https://github.com/DigitalExcellence/dex-backend/wiki/Perfomancing-testing)
-* [Docker Swarm test environment](https://github.com/DigitalExcellence/dex-backend/wiki/Migrating-to-Microservices-&-Container-Orchestration)
+* [Docker Swarm test environment](https://github.com/DigitalExcellence/dex-backend/wiki/Docker-Swarm-test-environment)
 
 ### Extending
 * [Add new data source to wizard](https://github.com/DigitalExcellence/dex-backend/wiki/Add-data-source-to-the-wizard)
