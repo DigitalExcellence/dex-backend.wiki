@@ -16,6 +16,7 @@
 
 ### Extending
 * [Add new data source to wizard](https://github.com/DigitalExcellence/dex-backend/wiki/Add-data-source-to-the-wizard)
+* [Converting to scalable infrastructure](https://github.com/DigitalExcellence/dex-backend/wiki/Further-converting-DeX-to-scalable-infrastructure)
 
 ### Infrastructure
 * [Explanation](https://github.com/DigitalExcellence/dex-backend/wiki/Explanation)
