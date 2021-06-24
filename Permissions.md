@@ -25,6 +25,10 @@
      <td>Data Officer</td>
      <td>Someone who is able to retrieve and delete personal data from someone else on the same institution</td>
   </tr>
+  <tr>
+     <td>Alumni</td>
+     <td>Someone who is graduated. This account is converted from registered to alumni.</td>
+  </tr>
 </table>
 
 ## Scopes
@@ -32,7 +36,7 @@
 <table>
   <tr>
     <th>Permission</th>
-    <th colspan="5">Roles</th>
+    <th colspan="6">Roles</th>
   </tr>
   <tr>
     <th/>
@@ -41,6 +45,7 @@
     <th>RegisteredUser</th>
     <th>Guest</th>
     <th>Data Officer</th>
+    <th>Alumni</th>
   </tr>
   <tr align="center">
     <td colspan="1">EmbedRead</td>
@@ -49,22 +54,25 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
+    <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedWrite</td>
     <td> x </td>
     <td> x </td>
     <td> x </td>
-    <td>  </td>
-<td> x </td>
-  </tr>
+    <td></td>
+    <td> x </td>
+    <td> </td>
+</tr>
 <tr align="center">
     <td colspan="1">HighlightRead</td>
     <td> x </td>
     <td> x </td>
     <td> x </td>
     <td> x </td>
-<td> x </td>
+    <td> x </td>
+    <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightWrite</td>
@@ -72,7 +80,8 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
-<td>  </td>
+    <td>  </td>
+    <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">ProjectWrite</td>
@@ -80,7 +89,8 @@
     <td> x </td>
     <td> x </td>
     <td>  </td>
-<td> x </td>
+    <td> x </td>
+    <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">UserWrite</td>
@@ -88,7 +98,8 @@
     <td> x </td>
     <td> x </td>
     <td> x </td>
-<td> x </td>
+    <td> x </td>
+    <td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">UserRead</td>
@@ -97,7 +108,7 @@
     <td> x </td>
     <td> x </td>
 <td> x </td>
-
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">RoleRead</td>
@@ -105,6 +116,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
 <td>  </td>
   </tr>
 <tr align="center">
@@ -114,6 +126,7 @@
     <td>  </td>
     <td>  </td>
 <td>  </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightRead</td>
@@ -122,6 +135,7 @@
     <td> x </td>
     <td> x </td>
 <td> x </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">HighlightWrite</td>
@@ -129,6 +143,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
 <td>  </td>
   </tr>
 <tr align="center">
@@ -138,6 +153,7 @@
     <td> x </td>
     <td> x </td>
 <td> x </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">EmbedWrite</td>
@@ -146,12 +162,14 @@
     <td>  </td>
     <td>  </td>
 <td>  </td>
+<td>  </td>
 <tr align="center">
     <td colspan="1">FileWrite</td>
     <td> x </td>
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
 <td>  </td>
   </tr>
 <tr align="center">
@@ -161,6 +179,7 @@
     <td>  </td>
     <td>  </td>
 <td> x </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionUserWrite</td>
@@ -169,6 +188,7 @@
     <td>  </td>
     <td>  </td>
 <td> x </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionProjectWrite</td>
@@ -177,6 +197,7 @@
     <td>  </td>
     <td>  </td>
 <td> x </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionEmbedWrite</td>
@@ -185,6 +206,7 @@
     <td>  </td>
     <td>  </td>
 <td> x </td>
+<td>  </td>
   </tr>
 <tr align="center">
     <td colspan="1">InstitutionRead</td>
@@ -192,6 +214,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
 <td>  </td>
   </tr>
 <tr align="center">
@@ -201,6 +224,7 @@
     <td>  </td>
     <td>  </td>
 <td>  </td>
+<td>  </td>
   </tr>
   </tr>
 <tr align="center">
@@ -209,6 +233,7 @@
     <td>  </td>
     <td>  </td>
     <td>  </td>
+<td>  </td>
 <td>  </td>
   </tr>
 </table>
