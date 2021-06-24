@@ -6,7 +6,6 @@
 * [Getting Started](https://github.com/DigitalExcellence/dex-backend/wiki/Getting-Started)
 
 ### Technical Documentation
-* [Deployment Instructions](https://github.com/DigitalExcellence/dex-backend/wiki/Deploying-DeX)
 * [Software Architecture Document](https://github.com/DigitalExcellence/dex-backend/wiki/Software-Architecture-Document)
 * [Search Controller Specification](https://github.com/DigitalExcellence/dex-backend/wiki/Search-specification)
 * [Service information](https://github.com/DigitalExcellence/dex-backend/wiki/Service-information)
