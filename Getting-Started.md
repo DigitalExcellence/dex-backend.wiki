@@ -38,7 +38,7 @@ It could be necessary to enable the management plugin for RabbitMQ by using the 
 ### Steps
 1. Clone backend repository
 2. Open solution 
-3. Right click -> Set as startup projects: Choose "Multiple startup projects" and select action 'Start' for 1_API and 6_IdentityServer 
+3. Right click -> Set as startup projects: Choose "Multiple startup projects" and select action 'Start' for 1_API and 8_IdentityServer 
 
 If the error below shows up your instance of RabbitMQ may not be running or the connection credentials ( [appsettings.Development.json](https://github.com/DigitalExcellence/dex-backend/blob/develop/API/appsettingsapi.Development.json) ) may be incorrect.  
 ![image](https://user-images.githubusercontent.com/44868678/121504731-85d43180-c9e2-11eb-9d68-e57bcc5c98b7.png)
