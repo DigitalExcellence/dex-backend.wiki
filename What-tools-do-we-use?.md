@@ -15,7 +15,7 @@
 Postman is still active in the pipleine to run integration tests. Research concluded that XUnit was a better fit to run integration tests so we migrated to XUnit. All new integration tests that will be written need to use XUnit. The existing tests that are written with Postman remain active in the pipeline.
 
 ## XUnit
-XUnit is the tool we use at DeX to perform integration tests. In the backend repository the 02.api.tests project is the project to run integration tests against the API.
+XUnit is the tool we use at DeX to perform integration tests. In the backend repository the 02.api.tests project is the project to run integration tests against the API. More information on how to setup XUnit can be found [on the XUnit section](https://github.com/DigitalExcellence/dex-backend/wiki/Getting-Started) of the getting started guide.
 
 ## Sentry
 
