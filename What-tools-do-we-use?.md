@@ -1,7 +1,9 @@
 # Tools
 
 ## Content 
-[Postman](#Postman)  
+~~[Postman](#Postman)~~
+
+[XUnit](#XUnit)  
 [Sentry](#Sentry)  
 [SonarQube](#SonarQube)  
 [Cloudflare](#Cloudflare)    
@@ -9,20 +11,11 @@
 
 [K6](#K6)
 
-## Postman
-We use a tool called Postman. https://www.postman.com/  
-Postman is a tool which can execute requests to an API. Postman also has options to write tests on each request.
+## ~~Postman~~
+Postman is still active in the pipleine to run integration tests. Research concluded that XUnit was a better fit to run integration tests so we migrated to XUnit. All new integration tests that will be written need to use XUnit.
 
-Examples of tests we use in DeX are: 
-* Check if status code matches expected status code.
-* Check if response data matches expected data.
-* Check time between sending request and receiving response.
-
-Postman is integrated within our Github pipeline. On each commit to a pull request all tests are runned. If the tests fail, it will not be able to merge the pull request to develop.  
- 
-![Postmantests](https://user-images.githubusercontent.com/44868678/101143375-16d2e600-3617-11eb-935f-0e6406c6597f.PNG)
-
-A [Postman guideline](https://github.com/DigitalExcellence/dex-backend/wiki/Postman-guide) was written by the DeX team, which can provide you with more information.
+## XUnit
+XUnit is the tool we use at DeX to perform integration tests. In the backend repository the 02.api.tests project is the project to run integration tests against the API.
 
 ## Sentry
 
