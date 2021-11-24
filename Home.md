@@ -10,8 +10,7 @@ To learn what DeX is and what our goals are, visit [this](https://github.com/Dig
 1. [Getting started](https://github.com/DigitalExcellence/dex-backend/wiki/Getting-Started)
 2. [Coding guidelines](https://github.com/DigitalExcellence/dex-backend/wiki/Coding-guidelines)
 3. [Managing Entity Framework Migrations](https://github.com/DigitalExcellence/dex-backend/wiki/Manage-migrations)
-4. [Integration testing: Postman guide](https://github.com/DigitalExcellence/dex-backend/wiki/Postman-guide)
-5. [Performance testing with K6](https://github.com/DigitalExcellence/dex-backend/wiki/Perfomancing-testing)
+4. [Performance testing with K6](https://github.com/DigitalExcellence/dex-backend/wiki/Perfomancing-testing)
 
 ## Documentation
 
