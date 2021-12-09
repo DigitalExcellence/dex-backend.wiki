@@ -77,7 +77,7 @@ To check if API is working:
 - Docker or the following two enviroment variables on your local machine:
  **ApiAddress**=**https://localhost:5001/**
 and
- **IdentityAddress**=**https://localhost:5001/**
+ **IdentityAddress**=**https://localhost:5004/**
 
 ### Steps
 When running XUnit in the docker container the following steps apply:
