@@ -77,13 +77,13 @@ To check if API is working:
 - Docker or the following two enviroment variables on your local machine:
  **ApiAddress**=**https://localhost:5001/**
 and
- **IdentityAddress**=**https://localhost:5004/**
+ **IdentityAddress**=**https://localhost:5005/**
 
 ### Steps
 When running XUnit in the docker container the following steps apply:
 1. run `docker-compose up` (for the backend)
 2. run `docker build -t dex-backend_xunit -f API.Tests/Dockerfile .` from the root of the repository. When new tests are added this builds the new image.
-3. run `docker run -e "ApiAddress=https://api:5001/" -e "IdentityAddress=http://identity:5004/" --network  dex-backend_mssql-network dex-backend_xunit` Create a container with the newly build image. All XUnit tests will be executed automatically.
+3. run `docker run -e "ApiAddress=https://api:5001/" -e "IdentityAddress=http://identity:5005/" --network  dex-backend_mssql-network dex-backend_xunit` Create a container with the newly build image. All XUnit tests will be executed automatically.
 
 When you want to run the XUnit tests in your IDE you will need the two enviroment variables listed above.
 After that you can run the tests via the Test explorer like a normal .NET test.
